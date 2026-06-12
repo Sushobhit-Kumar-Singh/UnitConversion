@@ -1,0 +1,6 @@
+@UnitConversion_HostAddress = http://localhost:5031
+
+GET {{UnitConversion_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
